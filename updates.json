@@ -1,7 +1,13 @@
 {
   "addons": {
     "getrreckedads@effectiverange": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.3.0",
+          "update_link": "https://github.com/ExfilBravo/getreckedads-updates/releases/download/v0.3.0/getreckedads-0.3.0.xpi",
+          "update_hash": "sha256:151663f56ead826362e97042227f1a36120ca3c91c6f5fb1021f767059cba395"
+        }
+      ]
     }
   }
 }
