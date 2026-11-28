@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GetReckedAds privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f7f9; --fg: #15171a; --muted: #5b6270; --card: #fff; --accent: #d9302c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111317; --fg: #e9ebef; --muted: #9aa1ad; --card: #1b1e24; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { margin: 0 0 4px; font-size: 1.6rem; } h1 span { color: var(--accent); }
+  h2 { font-size: 1.1rem; margin-top: 28px; }
+  p, li { color: var(--fg); } .muted { color: var(--muted); }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Get<span>Recked</span>Ads privacy policy</h1>
+  <p class="muted">Last updated 27 November 2026. Applies to the GetReckedAds add-on for Firefox (desktop and Android).</p>
+
+  <h2>The short version</h2>
+  <p>GetReckedAds doesn't collect anything about you or your browsing. It has no account, no analytics and no server of its own. Everything it does happens in your browser. The one exception is optional and off until you turn it on: SponsorBlock lookups, described below.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li>Your settings, site switches, "My filters" and the YouTube parts you marked.</li>
+    <li>Counters and the weekly summary (what was blocked, top blocked hosts and sites).</li>
+    <li>The blocking log, the AI ad hunter (a small model that runs in the page) and the corrections you make to it.</li>
+    <li>Promo detection from YouTube captions: it reads the captions the YouTube player downloads for the video you're watching. If captions are off, it asks the player to load them out of sight, then switches them back off. Nothing is sent anywhere.</li>
+  </ul>
+  <p>You can export all of this yourself (Backup &amp; about, and the log's Save button). Removing the add-on deletes it.</p>
+
+  <h2>What is sent, and to whom</h2>
+  <ul>
+    <li><b>SponsorBlock lookups (optional, off until you press "Turn on SponsorBlock skipping" and Firefox confirms).</b> For each YouTube video, GetReckedAds sends <code>sponsor.ajay.app</code> the first 4 characters of a SHA-256 hash of the video's ID and gets back skip times for every video whose hash starts that way. Thousands of videos share those 4 characters, so SponsorBlock can't tell which one you're watching. No other information about you is sent. You can turn it off any time (Features page, or Firefox's add-on permissions).</li>
+    <li><b>"Share with SponsorBlock" (only when you press it).</b> Sends one part you marked: the video's ID, the start and end times, the category, and a random anonymous ID created on your device. It becomes part of SponsorBlock's public database. SponsorBlock's own privacy policy covers what it does with submissions.</li>
+    <li><b>Filter list downloads.</b> The add-on downloads public filter lists (uBlock Origin, EasyList, AdGuard, Peter Lowe's list, malware-filter) from their publishers over HTTPS, like any download. Nothing about your browsing is included.</li>
+    <li><b>Tracker unmasking.</b> To spot trackers disguised as part of a site, the add-on asks your normal DNS resolver (through Firefox) what a hostname the page is already loading really points to.</li>
+    <li><b>Copy to your other device.</b> Your settings go into the part of a link after "#", which browsers never send to any server. You decide where that link goes.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions or problems: open an issue at <a href="https://github.com/ExfilBravo/getreckedads/issues">github.com/ExfilBravo/getreckedads</a>. The full source code is there too.</p>
+</main>
+</body>
+</html>
