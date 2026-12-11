@@ -19,9 +19,12 @@
 <body>
 <main>
   <h1>Get<span>Recked</span>Ads updates</h1>
-  <p>This site is the update feed for GetReckedAds, a Firefox ad blocker. Firefox checks
-  <code>updates.json</code> here about once a day and installs new signed versions on its own.</p>
-  <div class="card" id="latest">Latest version: checking…</div>
+  <p>GetReckedAds is a free, open-source ad and tracker blocker for Firefox on desktop and Android,
+  with SponsorBlock, cookie-banner rejection, link cleaning and a local AI ad hunter.</p>
+  <div class="card"><a href="https://addons.mozilla.org/firefox/addon/getreckedads/"><b>Get it from addons.mozilla.org</b></a></div>
+  <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/ExfilBravo/getreckedads">Source code</a></p>
+  <p class="muted" style="font-size:.9em">Early private builds updated from <code>updates.json</code> here; they move over to Mozilla's updates on their own.</p>
+  <div class="card" id="latest" hidden>Latest version: checking…</div>
 </main>
 <script>
   fetch('updates.json', { cache: 'no-store' }).then((r) => r.json()).then((j) => {
