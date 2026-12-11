@@ -3,6 +3,11 @@
     "getrreckedads@effectiverange": {
       "updates": [
         {
+          "version": "0.4.0",
+          "update_link": "https://github.com/ExfilBravo/getreckedads-updates/releases/download/v0.4.0/getreckedads-0.4.0.xpi",
+          "update_hash": "sha256:70f96207c16509ce4b7a7990a9705b862591a7e74965c0c62f17584fbf8dfaa1"
+        },
+        {
           "version": "0.3.1",
           "update_link": "https://github.com/ExfilBravo/getreckedads-updates/releases/download/v0.3.1/getreckedads-0.3.1.xpi",
           "update_hash": "sha256:d9734a21dd582ab0df2fd79724928383c5b14727907224e00e24367a157e8c7d"
