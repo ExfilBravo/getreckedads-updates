@@ -21,7 +21,7 @@
   <p class="muted">Last updated 27 November 2026. Applies to the GetReckedAds add-on for Firefox (desktop and Android).</p>
 
   <h2>The short version</h2>
-  <p>GetReckedAds doesn't collect anything about you or your browsing. It has no account, no analytics and no server of its own. Everything it does happens in your browser. The one exception is optional and off until you turn it on: SponsorBlock lookups, described below.</p>
+  <p>GetReckedAds doesn't collect anything about you or your browsing. It has no account, no analytics and no server of its own. Everything it does happens in your browser. The one exception is SponsorBlock lookups, described below. Firefox lists them when you add GetReckedAds, and you can switch them off any time.</p>
 
   <h2>What stays on your device</h2>
   <ul>
@@ -34,7 +34,7 @@
 
   <h2>What is sent, and to whom</h2>
   <ul>
-    <li><b>SponsorBlock lookups (optional, off until you press "Turn on SponsorBlock skipping" and Firefox confirms).</b> For each YouTube video, GetReckedAds sends <code>sponsor.ajay.app</code> the first 4 characters of a SHA-256 hash of the video's ID and gets back skip times for every video whose hash starts that way. Thousands of videos share those 4 characters, so SponsorBlock can't tell which one you're watching. No other information about you is sent. You can turn it off any time (Features page, or Firefox's add-on permissions).</li>
+    <li><b>SponsorBlock lookups (on from install; Firefox lists them as browsing activity when you add GetReckedAds).</b> For each YouTube video, GetReckedAds sends <code>sponsor.ajay.app</code> the first 4 characters of a SHA-256 hash of the video's ID and gets back skip times for every video whose hash starts that way. Thousands of videos share those 4 characters, so SponsorBlock can't tell which one you're watching. No other information about you is sent. You can turn it off any time with the SponsorBlock switch (welcome page or Features page); then nothing is sent.</li>
     <li><b>"Share with SponsorBlock" (only when you press it).</b> Sends one part you marked: the video's ID, the start and end times, the category, and a random anonymous ID created on your device. It becomes part of SponsorBlock's public database. SponsorBlock's own privacy policy covers what it does with submissions.</li>
     <li><b>Filter list downloads.</b> The add-on downloads public filter lists (uBlock Origin, EasyList, AdGuard, Peter Lowe's list, malware-filter) from their publishers over HTTPS, like any download. Nothing about your browsing is included.</li>
     <li><b>Tracker unmasking.</b> To spot trackers disguised as part of a site, the add-on asks your normal DNS resolver (through Firefox) what a hostname the page is already loading really points to.</li>
